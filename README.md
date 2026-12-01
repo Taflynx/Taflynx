@@ -63,6 +63,17 @@ A vetted knowledge base of know-how for building AI agents, served to my other a
 - **Grounded.** Every insight keeps a verbatim quote and a timestamp from its source, and every guideline says when not to apply it.
 - **Budget-capped.** Every model call is checked against a monthly cap before it runs.
 
+### Lynx
+
+<a href="https://github.com/Taflynx/lynx-showcase"><img src="https://raw.githubusercontent.com/Taflynx/lynx-showcase/main/assets/hero.png" alt="Lynx: every channel in, every agent on a leash." width="100%"></a>
+
+One hub for every communication channel I have, and an MCP router that decides what each of my AI agents may see and do.
+
+- **Every channel, one store.** Phone lines, Gmail, WhatsApp, Telegram and SMS come in through official connectors and are grouped by person, with the whole history.
+- **A routing table for agents.** Per agent, per asset, per capability: allow, approve or deny. No rule means no access, and the most specific rule wins.
+- **Least privilege, down to the message.** A content filter can limit an agent to one mailbox and only the mail its job needs.
+- **Nothing goes out on its own.** Every send, call or calendar write an agent asks for waits for my approval, and everything lands in a hash-chained audit log.
+
 ### Sidekick
 
 <a href="https://github.com/Taflynx/sidekick-showcase"><img src="https://raw.githubusercontent.com/Taflynx/sidekick-showcase/main/assets/hero.png" alt="Sidekick: your next line, under the camera." width="100%"></a>
@@ -81,6 +92,7 @@ In a video meeting your eyes belong on the camera, not on your notes. Sidekick t
 | [**Panoui!**](https://github.com/Taflynx/panoui.com) | Every curb, decoded live: a parking app for iPhone and Android, built by a studio of ~35 specialised AI agents with one human approval gate. My own initiative. |
 | [**BrainOS**](https://github.com/Taflynx/brainos-showcase) | A digital twin of how I think: learns from my real Claude Code conversations, writes agent skills from the evidence, and is graded against my actual replies. |
 | [**AiQ**](https://github.com/Taflynx/aiq-showcase) | Signal from the AI noise: a vetted knowledge base of agent-building know-how, with cheap triage, two human approval gates, and delivery to my agents over MCP. |
+| [**Lynx**](https://github.com/Taflynx/lynx-showcase) | Every channel in, every agent on a leash: one hub for phone, Gmail, WhatsApp, Telegram and SMS, with an MCP router whose routing table gives each AI agent least-privilege access and puts every outgoing action behind my approval. |
 | [**Sidekick**](https://github.com/Taflynx/sidekick-showcase) | Your next line, under the camera: a tablet next to the webcam listens to the meeting, reads each participant's tone, and writes what to say in short sentences paced for reading aloud. |
 | [**Lastdrop**](https://github.com/Taflynx/lastdrop) | Know before the last shot: a low-water alert for an espresso machine, with a capacitive sensor outside the tank, ESPHome and Home Assistant, in a parametric 3D-printed housing with an inlaid logo. |
 | [**Edik**](https://github.com/Taflynx/edik-showcase) | Patient tech support for my parents: a Telegram agent in Russian, with voice and annotated screenshots, where every sensitive answer goes through me. |
