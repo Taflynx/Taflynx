@@ -65,7 +65,7 @@ A vetted knowledge base of know-how for building AI agents, served to my other a
 
 ### Lynx
 
-<a href="https://github.com/Taflynx/lynx-showcase"><img src="https://raw.githubusercontent.com/Taflynx/lynx-showcase/main/assets/hero.png" alt="Lynx: every channel in, every agent on a leash." width="100%"></a>
+<a href="https://github.com/Taflynx/lynx-showcase"><img src="https://raw.githubusercontent.com/Taflynx/lynx-showcase/main/assets/lynx-hero.png" alt="Lynx: every channel in, every agent on a leash." width="100%"></a>
 
 One hub for every communication channel I have, and an MCP router that decides what each of my AI agents may see and do.
 
