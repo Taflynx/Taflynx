@@ -54,7 +54,7 @@ A digital twin of how I think, learned from my real conversations rather than qu
 
 ### AiQ
 
-<a href="https://github.com/Taflynx/aiq-showcase"><img src="https://raw.githubusercontent.com/Taflynx/aiq-showcase/main/assets/hero.png" alt="AiQ: signal from the AI noise." width="100%"></a>
+<a href="https://github.com/Taflynx/aiq-showcase"><img src="https://raw.githubusercontent.com/Taflynx/aiq-showcase/main/assets/hero.webp" alt="AiQ: signal from the AI noise." width="100%"></a>
 
 A vetted knowledge base of know-how for building AI agents, served to my other agents over MCP.
 
