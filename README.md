@@ -76,7 +76,7 @@ One hub for every communication channel I have, and an MCP router that decides w
 
 ### Sidekick
 
-<a href="https://github.com/Taflynx/sidekick-showcase"><img src="https://raw.githubusercontent.com/Taflynx/sidekick-showcase/main/assets/hero.png" alt="Sidekick: your next line, under the camera." width="100%"></a>
+<a href="https://github.com/Taflynx/sidekick-showcase"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Taflynx/sidekick-showcase/main/assets/hero.png"><img src="https://raw.githubusercontent.com/Taflynx/sidekick-showcase/main/assets/hero.webp" alt="Sidekick: your next line, under the camera." width="100%"></picture></a>
 
 In a video meeting your eyes belong on the camera, not on your notes. Sidekick turns the tablet next to my webcam into a teleprompter that listens.
 
