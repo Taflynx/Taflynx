@@ -43,7 +43,7 @@ Four parking signs on one pole, one plain answer. Panoui! shows where you can pa
 
 ### BrainOS
 
-<a href="https://github.com/Taflynx/brainos-showcase"><img src="https://raw.githubusercontent.com/Taflynx/brainos-showcase/main/assets/hero.png" alt="BrainOS: a digital twin of how I think." width="100%"></a>
+<a href="https://github.com/Taflynx/brainos-showcase"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Taflynx/brainos-showcase/main/assets/hero.png"><img src="https://raw.githubusercontent.com/Taflynx/brainos-showcase/main/assets/hero.webp" alt="BrainOS: a digital twin of how I think." width="100%"></picture></a>
 
 A digital twin of how I think, learned from my real conversations rather than questionnaires.
 
