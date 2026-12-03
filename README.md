@@ -32,7 +32,7 @@ Based in Montréal. I started in law (LL.B), moved through IT operations and pro
 
 ### Panoui!
 
-<a href="https://github.com/Taflynx/panoui.com"><img src="https://raw.githubusercontent.com/Taflynx/panoui.com/main/assets/hero.png" alt="Panoui!: every curb, decoded live." width="100%"></a>
+<a href="https://github.com/Taflynx/panoui.com"><img src="assets/panoui-hero.webp" alt="Panoui!: every curb, decoded live. A car drives the streets, stops, and a tapped curb gets a plain answer by its colour." width="100%"></a>
 
 Four parking signs on one pole, one plain answer. Panoui! shows where you can park right now, on iPhone and Android.
 
